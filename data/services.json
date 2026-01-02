@@ -1,0 +1,133 @@
+{
+  "hair": {
+    "title": "Hair Studio",
+    "description": "Precision haircuts, premium coloring, and nourishing hair rituals crafted to enhance your natural beauty and confidence.",
+    "services": [
+      {
+        "image": "../images/services/haircut.jpeg",
+        "name": "Haircut & Styling",
+        "details": "Professional haircut with wash and styling",
+        "price": "₹800"
+      },
+      {
+        "image": "../images/services/hair-spa.jpeg",
+        "name": "Hair Spa",
+        "details": "Deep nourishment and scalp therapy",
+        "price": "₹1,500"
+      },
+      {
+        "image": "../images/services/hair-color.jpeg",
+        "name": "Hair Coloring",
+        "details": "Global, highlights, balayage & creative colors",
+        "price": "₹3,500+"
+      }
+    ]
+  },
+
+  "nail": {
+    "title": "Nail Bar",
+    "description": "Elegant manicures, spa pedicures, and artistic nail designs finished with precision, care, and lasting beauty.",
+    "services": [
+      {
+        "image": "../images/services/nail-art.jpeg",
+        "name": "Manicure",
+        "details": "Classic and luxury manicure treatments",
+        "price": "₹700"
+      },
+      {
+        "image": "../images/services/pedicure.jpeg",
+        "name": "Pedicure",
+        "details": "Spa pedicure with relaxation massage",
+        "price": "₹1,200"
+      },
+      {
+        "image": "../images/services/nail-extension.jpeg",
+        "name": "Nail Extensions",
+        "details": "Gel & acrylic nail extensions",
+        "price": "₹2,500"
+      }
+    ]
+  },
+
+  "skin": {
+    "title": "Skin & Beauty",
+    "description": "Advanced skincare treatments designed to restore balance, enhance glow, and reveal naturally radiant skin.",
+    "services": [
+      {
+        "image": "../images/services/facial.jpeg",
+        "name": "Glow Facial",
+        "details": "Instant glow and hydration facial",
+        "price": "₹1,800"
+      },
+      {
+        "image": "../images/services/detan.jpeg",
+        "name": "Detan Treatment",
+        "details": "Removes tan and evens skin tone",
+        "price": "₹1,200"
+      },
+      {
+        "image": "../images/services/threading.jpeg",
+        "name": "Threading & Waxing",
+        "details": "Eyebrow threading & full body waxing",
+        "price": "₹300+"
+      }
+    ]
+  },
+
+  "makeup": {
+    "title": "Makeup Studio",
+    "description": "Flawless makeup artistry for parties, bridal moments, and special occasions that highlight your unique features.",
+    "services": [
+      {
+        "image": "../images/services/party-makeup.jpeg",
+        "name": "Party Makeup",
+        "details": "HD makeup with hair styling",
+        "price": "₹3,000"
+      },
+      {
+        "image": "../images/services/bridal-makeup.jpeg",
+        "name": "Bridal Makeup",
+        "details": "Complete bridal makeup & hair",
+        "price": "₹15,000+"
+      }
+    ]
+  },
+
+  "spa": {
+    "title": "Spa & Wellness",
+    "description": "Rejuvenating spa therapies that relax the body, calm the mind, and restore overall well-being.",
+    "services": [
+      {
+        "image": "../images/services/spa.jpeg",
+        "name": "Body Spa",
+        "details": "Full body relaxation therapy",
+        "price": "₹2,500"
+      },
+      {
+        "image": "../images/services/massage.jpeg",
+        "name": "Head & Foot Massage",
+        "details": "Stress relief massage therapy",
+        "price": "₹1,200"
+      }
+    ]
+  },
+
+  "bridal": {
+    "title": "Bridal & Events",
+    "description": "Luxury bridal and event styling services crafted to create timeless elegance for your most special moments.",
+    "services": [
+      {
+        "image": "../images/services/pre-bridal.jpeg",
+        "name": "Pre-Bridal Package",
+        "details": "Complete skin, hair & beauty prep",
+        "price": "₹12,000+"
+      },
+      {
+        "image": "../images/services/event-makeup.jpeg",
+        "name": "Event Styling",
+        "details": "Makeup & hair for special events",
+        "price": "₹4,000+"
+      }
+    ]
+  }
+}

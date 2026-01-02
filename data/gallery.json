@@ -1,0 +1,46 @@
+
+
+
+
+{
+  "gallery": [
+    { "src": "images/gallery/gallery1.jpeg", "alt": "Natural Pink Makeup" },
+    { "src": "images/gallery/gallery2.jpeg", "alt": "Luxury Hair Styling" },
+    { "src": "images/gallery/gallery3.jpeg", "alt": "Nail Art Design" },
+    { "src": "images/gallery/gallery4.jpeg", "alt": "Skin & Beauty Care" },
+    { "src": "images/gallery/gallery5.jpeg", "alt": "Elegant Makeup" },
+    { "src": "images/gallery/gallery6.jpeg", "alt": "Bridal Hair Styling" },
+    { "src": "images/gallery/gallery7.jpeg", "alt": "Spa & Wellness" },
+    { "src": "images/gallery/gallery8.jpeg", "alt": "Luxury Nails" },
+    { "src": "images/gallery/gallery9.jpeg", "alt": "Party Makeup" },
+    { "src": "images/gallery/gallery10.jpeg", "alt": "Hair Treatment" },
+    { "src": "images/gallery/gallery11.jpeg", "alt": "Natural Pink Makeup" },
+    { "src": "images/gallery/gallery12.jpeg", "alt": "Luxury Hair Styling" },
+    { "src": "images/gallery/gallery13.jpeg", "alt": "Nail Art Design" },
+    { "src": "images/gallery/gallery14.jpeg", "alt": "Skin & Beauty Care" },
+    { "src": "images/gallery/gallery15.jpeg", "alt": "Elegant Makeup" },
+    { "src": "images/gallery/gallery16.jpeg", "alt": "Bridal Hair Styling" },
+    { "src": "images/gallery/gallery17.jpeg", "alt": "Spa & Wellness" },
+    { "src": "images/gallery/gallery18.jpeg", "alt": "Luxury Nails" },
+    { "src": "images/gallery/gallery19.jpg", "alt": "Party Makeup" },
+    { "src": "images/gallery/gallery20.jpeg", "alt": "Hair Treatment" },
+    { "src": "images/gallery/gallery21.jpeg", "alt": "Natural Pink Makeup" },
+    { "src": "images/gallery/gallery22.jpeg", "alt": "Luxury Hair Styling" },
+    { "src": "images/gallery/gallery23.jpeg", "alt": "Nail Art Design" },
+    { "src": "images/gallery/gallery24.jpeg", "alt": "Skin & Beauty Care" },
+    { "src": "images/gallery/gallery25.jpeg", "alt": "Elegant Makeup" },
+    { "src": "images/gallery/gallery26.jpeg", "alt": "Bridal Hair Styling" },
+    { "src": "images/gallery/gallery27.jpeg", "alt": "Spa & Wellness" },
+    { "src": "images/gallery/gallery28.jpeg", "alt": "Luxury Nails" },
+    { "src": "images/gallery/gallery29.jpeg", "alt": "Party Makeup" },
+    { "src": "images/gallery/gallery30.jpeg", "alt": "Hair Treatment" },
+    { "src": "images/gallery/gallery31.jpeg", "alt": "Natural Pink Makeup" },
+    { "src": "images/gallery/gallery32.jpeg", "alt": "Luxury Hair Styling" },
+    { "src": "images/gallery/gallery33.jpeg", "alt": "Nail Art Design" },
+    { "src": "images/gallery/gallery34.jpeg", "alt": "Skin & Beauty Care" },
+    { "src": "images/gallery/gallery35.jpeg", "alt": "Elegant Makeup" },
+    { "src": "images/gallery/gallery36.jpeg", "alt": "Bridal Hair Styling" },
+    { "src": "images/gallery/gallery37.jpeg", "alt": "Spa & Wellness" },
+    { "src": "images/gallery/gallery38.jpeg", "alt": "Luxury Nails" }
+  ]
+}

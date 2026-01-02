@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivory Studio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+  <div class="container">
+
+
+    <a class="navbar-brand" href="#">
+      <img src="images/logo1.png" alt="Ivory Studio">
+    </a>
+
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <i class="fa-solid fa-bars-staggered"></i>
+</button>
+
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#services">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#gallery">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+      <a href="#contact" class="book-btn ms-lg-3">Book Appointment</a>
+
+    </div>
+
+
+
+  </div>
+</nav>
+
+<!-- Spacer so content doesn’t hide behind navbar -->
+<div class="nav-space"></div>
+
+<div class="home">
+  <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+  <div class="carousel-inner">
+
+    <!-- VIDEO 1 -->
+    <div class="carousel-item active">
+      <video class="d-block w-100 carousel-video"
+             autoplay muted loop playsinline>
+        <source src="videos/video1.mp4" type="video/mp4">
+      </video>
+        <div class="carousel-overlay">
+    <h1>Ivory Studio</h1>
+    <p>Luxury Beauty & Care</p>
+    <a href="#services" class="overlay-btn">Explore Services</a>
+  </div>
+    </div>
+
+    <!-- VIDEO 2 -->
+    <div class="carousel-item">
+      <video class="d-block w-100 carousel-video"
+             autoplay muted loop playsinline>
+        <source src="videos/video2.mp4" type="video/mp4">
+      </video>
+       <div class="carousel-overlay">
+    <h1>Ivory Studio</h1>
+    <p>Premium Hair Studio</p>
+    <a href="#services" class="overlay-btn">Explore Services</a>
+  </div>
+    </div>
+
+    <!-- VIDEO 3 -->
+    <div class="carousel-item">
+      <video class="d-block w-100 carousel-video"
+             autoplay muted loop playsinline>
+        <source src="videos/video3.mp4" type="video/mp4">
+      </video>
+       <div class="carousel-overlay">
+    <h1>Ivory Studio</h1>
+    <p>Elegant Nail Experience</p>
+    <a href="#services" class="overlay-btn">Explore Services</a>
+  </div>
+    </div>
+
+  </div>
+
+
+
+<button class="carousel-control-prev simple-arrow" type="button"
+        data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+  <i class="fa-solid fa-chevron-left"></i>
+</button>
+
+<button class="carousel-control-next simple-arrow" type="button"
+        data-bs-target="#carouselExampleFade" data-bs-slide="next">
+  <i class="fa-solid fa-chevron-right"></i>
+</button>
+
+
+
+
+</div>
+
+</div>
+
+<section class="services" id="services">
+  <h2 class="title">Our Services</h2>
+
+  <div class="services-grid">
+
+    <div class="service-card">
+      <img src="images/service1.jpeg" alt="Hair Studio">
+      <h3>Hair Studio</h3>
+      <p>Precision cuts, premium coloring, and nourishing hair rituals designed to enhance your natural beauty.</p>
+      <a href="pages/service-details.html?service=hair" class="service-btn">Explore Service</a>
+    </div>
+
+    <div class="service-card">
+      <img src="images/service2.jpeg" alt="Nail Bar">
+      <h3>Nail Bar</h3>
+      <p>Elegant manicures, artistic nail designs, and spa pedicures crafted with care and perfection.</p>
+      <a href="pages/service-details.html?service=nail" class="service-btn">Explore Service</a>
+    </div>
+
+    <div class="service-card">
+      <img src="images/service3.jpeg" alt="Skin & Beauty">
+      <h3>Skin & Beauty</h3>
+      <p>Advanced skincare treatments focused on glow, hydration, and timeless radiance.</p>
+      <a href="pages/service-details.html?service=skin" class="service-btn">Explore Service</a>
+    </div>
+
+    <div class="service-card">
+  <img src="images/service5.jpg" alt="Makeup Studio">
+  <h3>Makeup Studio</h3>
+  <p>
+    Flawless makeup for parties, bridal events, and special occasions — tailored to enhance your natural features.
+  </p>
+  <a href="pages/service-details.html?service=makeup" class="service-btn">Explore Service</a>
+</div>
+
+<div class="service-card">
+  <img src="images/gallery/gallery23.jpeg" alt="Spa & Wellness">
+  <h3>Spa & Wellness</h3>
+  <p>
+    Rejuvenating spa rituals and wellness therapies designed to relax, restore, and refresh the body and mind.
+  </p>
+  <a href="pages/service-details.html?service=spa" class="service-btn">Explore Service</a>
+</div>
+
+    <div class="service-card">
+      <img src="images/service4.jpeg" alt="Bridal Services">
+      <h3>Bridal & Events</h3>
+      <p>Bespoke bridal and occasion styling that reflects elegance, confidence, and luxury.</p>
+      <a href="pages/service-details.html?service=bridal" class="service-btn">Explore Service</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <h2 class="title">Gallery</h2>
+
+<div class="container">
+  <div id="galleryRow" class="row row-cols-2 row-cols-md-4 g-3"></div>
+  <div class="text-center mt-3">
+    <a href="pages/gallery.html" class="gallery-btn">More</a>
+  </div>
+</div>
+
+
+
+</section>
+
+
+<section id="contact" class="contact-section">
+  <h2 class="title">Book Appointment</h2>
+
+  <div class="container">
+
+    <!-- Appointment Form -->
+    <div class="contact-card">
+      <form class="contact-form" id="contactForm">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <input type="text" id="name" placeholder="Your Name" required>
+          </div>
+          <div class="col-md-6">
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+          </div>
+                    <div class="col-12">
+            <input type="email" id="email" placeholder="Email Address">
+          </div>
+
+          <div class="col-md-6">
+            <select id="service" required>
+              <option value="">Select Service</option>
+              <option value="hair">Hair Studio</option>
+              <option value="nail">Nail Bar</option>
+              <option value="skin">Skin & Beauty</option>
+              <option value="makeup">Makeup Studio</option>
+              <option value="spa">Spa & Wellness</option>
+              <option value="bridal">Bridal & Events</option>
+            </select>
+          </div>
+<div class="col-md-6">
+          <select id="subService" required>
+  <option value="">Select Sub Service</option>
+</select>
+</div>
+
+
+
+<div class="col-md-6">
+  <select id="date" required>
+    <option value="">Select Date</option>
+  </select>
+</div>
+
+<div class="col-md-6">
+  <select id="time" required>
+    <option value="">Select Time</option>
+  </select>
+</div>
+
+          <div class="col-12">
+            <textarea rows="3" id="message" placeholder="Message"></textarea>
+          </div>
+ 
+
+          <div class="col-12 text-center">
+            <button type="submit" class="book-btn small-btn">
+              Book Appointment
+            </button>
+            <button type="submit" class="book-btn small-btn " id="whatsappBtn">
+              <i class="fa-brands fa-whatsapp"></i>
+            </button>
+
+          </div>
+
+        </div>
+      </form>
+      <p id="formStatus" class="form-status"></p>
+      <p id="whatsappMsg" class="whatsapp-warning"></p>
+
+    </div>
+
+    <!-- Contact Info + Map -->
+    <div class="row mt-5 align-items-center">
+      <div class="col-md-5 contact-info">
+        <p><i class="fa-solid fa-phone"></i> +91 97376 85744</p>
+        <p>
+
+<a href="#" class="whatsapp-link" id="whatsappBtn">
+  <i class="fa-brands fa-whatsapp"></i> Book on WhatsApp
+</a>
+
+        </p>
+
+        <p><i class="fa-solid fa-envelope"></i> ivorystudio@email.com</p>
+        <p><i class="fa-solid fa-location-dot"></i> Ivory Studio, India</p>
+        <p class="timing">
+          <strong>Hours:</strong> Mon – Sun, 10:00 AM – 8:00 PM
+        </p>
+      </div>
+
+      <!-- Google Map -->
+      <div class="col-md-7">
+        <div class="map-box">
+          <iframe
+            src="https://www.google.com/maps?q=Ivory%20Studio%20India&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer></footer>
+
+
+
+
+<script>
+  const carousel = document.getElementById('carouselExampleFade');
+
+  carousel.addEventListener('slide.bs.carousel', () => {
+    const videos = carousel.querySelectorAll('video');
+    videos.forEach(video => {
+      video.pause();
+      video.currentTime = 0;
+    });
+  });
+
+  carousel.addEventListener('slid.bs.carousel', () => {
+    const activeVideo = carousel.querySelector('.carousel-item.active video');
+    if (activeVideo) {
+      activeVideo.play();
+    }
+  });
+</script>
+
+<script src="script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+
+
+
+</body>
+</html>
